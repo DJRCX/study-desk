@@ -26,3 +26,4 @@ practice-raw.md
 *.njsproj
 *.sln
 *.sw?
+.env*
