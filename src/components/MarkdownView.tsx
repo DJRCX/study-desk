@@ -77,6 +77,24 @@ function MarkdownChunk({ markdown }: { markdown: string }) {
             {children}
           </a>
         ),
+        table: ({ children, className, ...props }) => (
+          <div className="my-6 max-w-full overflow-x-auto overscroll-x-contain [-webkit-overflow-scrolling:touch]">
+            <table className={cn("min-w-full w-max", className)} {...props}>
+              {children}
+            </table>
+          </div>
+        ),
+        pre: ({ children, className, ...props }) => (
+          <pre
+            className={cn(
+              "max-w-full overflow-x-auto overscroll-x-contain [-webkit-overflow-scrolling:touch]",
+              className,
+            )}
+            {...props}
+          >
+            {children}
+          </pre>
+        ),
       }}
     >
       {markdown}
@@ -103,12 +121,13 @@ export function MarkdownView({ markdown, className }: Props) {
         "prose-p:leading-7 prose-p:text-foreground/90",
         "prose-li:leading-7",
         "prose-strong:text-foreground",
-        "prose-table:text-sm",
-        "prose-th:border prose-th:border-border prose-th:bg-muted/50 prose-th:px-3 prose-th:py-2 prose-th:text-left",
+        "prose-table:my-0 prose-table:text-sm prose-table:w-max prose-table:min-w-full",
+        "prose-th:border prose-th:border-border prose-th:bg-muted/50 prose-th:px-3 prose-th:py-2 prose-th:text-left prose-th:whitespace-nowrap",
         "prose-td:border prose-td:border-border prose-td:px-3 prose-td:py-2",
         "prose-code:rounded prose-code:bg-muted prose-code:px-1 prose-code:py-0.5 prose-code:before:content-none prose-code:after:content-none",
-        "prose-pre:bg-muted prose-pre:text-foreground",
-        "[&_.katex-display]:my-5 [&_.katex-display]:overflow-x-auto [&_.katex-display]:rounded-lg [&_.katex-display]:border [&_.katex-display]:border-border [&_.katex-display]:bg-muted/40 [&_.katex-display]:px-4 [&_.katex-display]:py-3",
+        "prose-pre:max-w-full prose-pre:overflow-x-auto prose-pre:bg-muted prose-pre:text-foreground",
+        "prose-img:max-w-full",
+        "[&_.katex-display]:my-5 [&_.katex-display]:overflow-x-auto [&_.katex-display]:overscroll-x-contain [&_.katex-display]:rounded-lg [&_.katex-display]:border [&_.katex-display]:border-border [&_.katex-display]:bg-muted/40 [&_.katex-display]:px-4 [&_.katex-display]:py-3",
         "[&_.katex]:text-[1.05em] [&_.katex-display>.katex]:text-[1.15em]",
         "[&_.katex-error]:text-destructive",
         className,

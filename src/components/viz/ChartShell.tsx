@@ -22,7 +22,9 @@ export function ChartShell({ title, description, children, className }: Props) {
           <p className="text-xs text-muted-foreground">{description}</p>
         ) : null}
       </figcaption>
-      <div className="px-2 pb-3 pt-2 sm:px-3">{children}</div>
+      <div className="max-w-full overflow-x-auto overscroll-x-contain [-webkit-overflow-scrolling:touch] px-2 pb-3 pt-2 sm:px-3">
+        {children}
+      </div>
     </figure>
   )
 }
