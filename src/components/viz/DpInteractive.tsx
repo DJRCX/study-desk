@@ -73,5 +73,5 @@ export function DpQuiz() {
 }
 
 export function DpStudyChecklist() {
-  return <StudyChecklist storageKey="stats-notes-dp-checklist" title="Your DP study checklist" tasks={tasks} />
+  return <StudyChecklist storageKey="study-desk-dp-checklist" title="Your DP study checklist" tasks={tasks} />
 }

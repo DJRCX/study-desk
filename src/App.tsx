@@ -20,7 +20,7 @@ import {
 } from "@/lib/theme"
 import { cn } from "@/lib/utils"
 
-const SIDEBAR_KEY = "stats-notes-sidebar-collapsed"
+const SIDEBAR_KEY = "study-desk-sidebar-collapsed"
 
 type Route =
   | { kind: "home" }
@@ -169,7 +169,7 @@ export default function App() {
     const media = window.matchMedia("(prefers-color-scheme: dark)")
     const onChange = () => {
       try {
-        if (window.localStorage.getItem("stats-notes-theme") == null) {
+        if (window.localStorage.getItem("study-desk-theme") == null) {
           const next = resolveTheme(null)
           setTheme(next)
           applyTheme(next)

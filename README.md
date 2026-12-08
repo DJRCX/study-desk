@@ -1,6 +1,6 @@
-# Statistics Notes
+# Study Desk
 
-Chaptered STA 101 exam study notes with a sidebar, KaTeX formulas, charts, and solved midterm questions.
+Portable exam study notes organized by semester, subject, and exam — with KaTeX, charts, and light/dark themes.
 
 ## Develop
 
@@ -15,3 +15,7 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Deploy
+
+Static Vite app. Production build output is `dist/`.

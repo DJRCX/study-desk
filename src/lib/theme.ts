@@ -1,6 +1,6 @@
 export type Theme = "light" | "dark"
 
-export const THEME_KEY = "stats-notes-theme"
+export const THEME_KEY = "study-desk-theme"
 
 export function getSystemTheme(): Theme {
   if (typeof window === "undefined") return "light"
@@ -26,7 +26,7 @@ export function resolveTheme(stored: Theme | null = readStoredTheme()): Theme {
 export function applyTheme(theme: Theme) {
   document.documentElement.classList.toggle("dark", theme === "dark")
   document.documentElement.style.colorScheme = theme
-  window.dispatchEvent(new Event("stats-notes-theme"))
+  window.dispatchEvent(new Event("study-desk-theme"))
 }
 
 export function persistTheme(theme: Theme) {

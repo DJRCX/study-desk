@@ -98,5 +98,5 @@ export function SpmQuiz() {
 }
 
 export function SpmStudyChecklist() {
-  return <StudyChecklist storageKey="stats-notes-spm-checklist" title="Your SPM study checklist" tasks={tasks} />
+  return <StudyChecklist storageKey="study-desk-spm-checklist" title="Your SPM study checklist" tasks={tasks} />
 }
